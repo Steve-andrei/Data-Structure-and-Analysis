@@ -1,6 +1,3 @@
-Here's your humanized Contact Book description:
-
----
 
 A C++ console application for managing personal and professional contacts with persistent file-backed storage and automatic alphabetical organization.
 
