@@ -1,22 +1,22 @@
-
+Here's your humanized Contact Book description:
 
 ---
 
 A C++ console application for managing personal and professional contacts with persistent file-backed storage and automatic alphabetical organization.
 
-The Contact Book is a menu-driven system that allows users to store, organize, search, and manage contact information. Users can add new contacts with a name, phone number, and email address, search for existing ones, delete outdated entries, and view the full contact list — all sorted alphabetically and saved to a local text file so data is preserved across sessions.
+The Contact Book is a simple menu-driven program that helps users store, organize, search, and manage their contact information in one place. Users can add new contacts with a name, phone number, and email address, search for existing ones, delete outdated entries, and view the full contact list. Contacts are automatically sorted alphabetically and saved to a local text file so nothing is lost even after closing the program.
 
 **Features**
 
-**Add Contact** — Input a resident's name, phone, and email with automatic duplicate checking and empty field validation
+**Add Contact** — Lets the user enter a name, phone number, and email. The program checks if any field is left empty and also checks if the contact name already exists before saving.
 
-**View Contacts** — Display all saved contacts in a numbered, alphabetically sorted list
+**View Contacts** — Shows all saved contacts in a clean numbered list, always arranged in alphabetical order for easy reading.
 
-**Search Contact** — Find a specific contact instantly by entering their exact name or phone number using linear search
+**Search Contact** — Lets the user type a name or phone number to find a specific contact. The program scans through the entire list and displays any matching result.
 
-**Delete Contact** — Remove a contact from the list with confirmation prompt before permanently deleting
+**Delete Contact** — Allows the user to pick a contact from the list and remove it. A confirmation prompt appears before anything is permanently deleted.
 
-**Persistent Storage** — All contacts are saved to a local text file (contacts.txt) and reloaded automatically on startup
+**Persistent Storage** — Every change is automatically saved to a local text file called contacts.txt. When the program is opened again, it loads all previously saved contacts right away.
 
 On launch, the main menu is displayed:
 ```
@@ -41,7 +41,7 @@ Ben|09282222222|ben@email.com
 
 | Structure | Purpose |
 |---|---|
-| `struct Contact` | Holds name, phone, and email of one contact |
+| `struct Contact` | Holds the name, phone, and email of one contact |
 | `vector<Contact>` | Stores all contacts dynamically in memory |
 
-Point values for sorting use C++ STL's built-in `sort()` with a custom `compareNames()` comparator that sorts contacts case-insensitively in ascending alphabetical order.
+Contacts are kept in alphabetical order using C++ STL's built-in `sort()` function with a custom `compareNames()` comparator that sorts names in a case-insensitive ascending order. This runs automatically every time a new contact is added.
